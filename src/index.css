@@ -1,0 +1,29 @@
+:root {
+  --bg: #15161a;
+  --panel: #1d1f24;
+  --border: #2e313a;
+  --text: #e8e6e1;
+  --muted: #8b8f99;
+  --accent: #f2b544;
+  --wood: #3a2a1e;
+  --fret: #9a9a9a;
+  --nut: #e8e0cc;
+  --string: #c9c2b0;
+  /* Interval / function colours, reused across screens */
+  --c-root: #f2b544;
+  --c-third: #5fb3f2;
+  --c-fifth: #7bd88f;
+  --c-seventh: #e37be0;
+  --c-other: #b7b2a8;
+  --c-tonic: #7bd88f;
+  --c-subdominant: #5fb3f2;
+  --c-dominant: #f07a6a;
+  --good: #7bd88f;
+  --bad: #f07a6a;
+  color-scheme: dark;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
