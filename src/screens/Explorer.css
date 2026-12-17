@@ -1,0 +1,5 @@
+.ex-row { margin-top: 12px; }
+.ex-sep { width: 1px; height: 22px; background: var(--border); }
+.ex-legend { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.ex-swatch { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.ex-note { margin: 10px 0 0; font-size: 13px; }

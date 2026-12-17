@@ -1,24 +1,30 @@
 import { useState } from 'react';
-import { Explorer } from './screens/Explorer';
-import { NoteDrill } from './screens/NoteDrill';
-import { ProgressionJam } from './screens/ProgressionJam';
+import { Finder } from './screens/Finder';
+import { Stage } from './screens/Stage';
+import { Learn } from './screens/Learn';
+import { stop } from './lib/player';
 import './App.css';
 
 const TABS = [
-  { id: 'explorer', label: 'Fretboard explorer', el: <Explorer /> },
-  { id: 'drill', label: 'Find every note', el: <NoteDrill /> },
-  { id: 'jam', label: 'Progression jam', el: <ProgressionJam /> },
+  { id: 'finder', label: 'Jam finder', el: <Finder /> },
+  { id: 'stage', label: 'Stage', el: <Stage /> },
+  { id: 'learn', label: 'Learn', el: <Learn /> },
 ] as const;
 
 export default function App() {
-  const [tab, setTab] = useState<(typeof TABS)[number]['id']>('explorer');
+  const [tab, setTab] = useState<(typeof TABS)[number]['id']>('finder');
+  const go = (id: typeof tab) => {
+    // The Learn screens run their own audio; don't let two backing tracks overlap.
+    if (id === 'learn') stop();
+    setTab(id);
+  };
   return (
-    <div className="app">
+    <div className={`app app-${tab}`}>
       <header className="app-header">
         <h1>gitar</h1>
         <nav>
           {TABS.map((t) => (
-            <button key={t.id} className={tab === t.id ? 'tab active' : 'tab'} onClick={() => setTab(t.id)}>
+            <button key={t.id} className={tab === t.id ? 'tab active' : 'tab'} onClick={() => go(t.id)}>
               {t.label}
             </button>
           ))}

@@ -1,0 +1,19 @@
+.jam-strip { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 8px; }
+.jam-card {
+  position: relative; min-width: 84px; padding: 10px 14px; border-radius: 8px; text-align: center; cursor: pointer;
+  background: var(--bg); border: 2px solid var(--fc); color: var(--text); opacity: 0.55; font: inherit;
+  transition: opacity .12s, transform .12s, background .12s;
+}
+.jam-card .rn { font-size: 13px; color: var(--fc); font-weight: 600; }
+.jam-card .cn { font-size: 22px; font-weight: 700; }
+.jam-card.current { opacity: 1; transform: translateY(-3px); background: color-mix(in srgb, var(--fc) 22%, var(--bg)); }
+.jam-card.next { opacity: 0.85; border-style: dashed; }
+.jam-card .rm { position: absolute; top: 1px; right: 5px; font-size: 13px; color: var(--muted); }
+.jam-card .rm:hover { color: var(--bad); }
+.jam-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.jam-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.jam-prompt { font-size: 20px; font-weight: 600; margin: 4px 0 12px; }
+.jam-controls label { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.jam-beats { display: flex; gap: 6px; }
+.jam-beats span { width: 14px; height: 14px; border-radius: 50%; background: var(--border); }
+.jam-beats span.on { background: var(--accent); }

@@ -1,0 +1,9 @@
+.nd-meter { position: relative; width: 160px; height: 10px; background: var(--border); border-radius: 5px; }
+.nd-meter::after { content: ''; position: absolute; left: 50%; top: -2px; width: 1px; height: 14px; background: var(--muted); }
+.nd-needle { position: absolute; top: -3px; width: 4px; height: 16px; border-radius: 2px; background: var(--bad); transform: translateX(-2px); transition: left 0.05s; }
+.nd-needle.ok { background: var(--good); }
+.nd-stat { display: flex; flex-direction: column; min-width: 80px; }
+.nd-stat .big { line-height: 1.1; }
+.nd-err { color: var(--bad); }
+.nd-pcs { display: flex; gap: 4px; flex-wrap: wrap; }
+.nd-pc { min-width: 40px; text-align: center; padding: 4px 6px; font-size: 12px; border-radius: 6px; border: 1px solid var(--border); }
