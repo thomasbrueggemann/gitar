@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Never commit secrets or band recordings
+.env*
+*.pem
+*.key
+samples/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aif
+*.aiff

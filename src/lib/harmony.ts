@@ -408,6 +408,8 @@ export function suggestNext(tonic: number, feelId: FeelId, current: Chord | null
       reason = `resolves the tension of ${chordToNumeral(tonic, current)}; ${m.text}`;
     }
     if (c.kind === 'home' && history.length >= 3) { score += 1.5; reason = `back home to close the phrase; ${m.text}`; }
+    // Diminished/augmented chords are passing colour, rarely what a jamming band wants first.
+    if (['dim', 'm7b5', 'aug'].includes(c.chord.quality)) score -= 2.5;
     if (prev && sameChord(prev, c.chord)) score -= 1.5; // avoid A-B-A ping-pong
     if (c.kind === 'tension' && c.target && sameChord(c.target, current)) score -= 2; // V/x right after x is odd
     out.push({ chord: c.chord, numeral: c.numeral ?? chordToNumeral(tonic, c.chord), kind: c.kind, reason, score });

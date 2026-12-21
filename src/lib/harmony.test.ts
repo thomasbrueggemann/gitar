@@ -56,6 +56,12 @@ describe('suggestNext', () => {
     expect(g.tension.length).toBeGreaterThan(0);
     expect(g.safe.map((x) => x.numeral)).toContain('IV');
   });
+  it('does not lead with a diminished chord', () => {
+    const cur = parseNumeral(D, 'I');
+    const hist = ['I', '♭VII', 'IV', 'I'].map((n) => parseNumeral(D, n));
+    const g = groupSuggestions(suggestNext(D, 'mixolydian', cur, hist));
+    expect(g.safe[0].chord.quality).not.toBe('dim');
+  });
   it('never suggests the current chord root', () => {
     const cur = parseNumeral(D, 'IV');
     expect(suggestNext(D, 'ionian', cur).every((x) => x.chord.root !== cur.root)).toBe(true);

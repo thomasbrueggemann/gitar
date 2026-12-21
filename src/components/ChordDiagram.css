@@ -1,0 +1,30 @@
+.chord-diagram {
+  margin: 0;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text);
+}
+.chord-diagram svg {
+  display: block;
+  height: auto;
+  overflow: visible;
+}
+.chord-diagram figcaption {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.cd-finger {
+  font: 700 8px system-ui, sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.cd-mark {
+  font: 700 11px system-ui, sans-serif;
+  text-anchor: middle;
+}
+.cd-pos {
+  font: 600 9px system-ui, sans-serif;
+  dominant-baseline: central;
+}

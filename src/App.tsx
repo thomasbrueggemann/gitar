@@ -2,10 +2,12 @@ import { useState } from 'react';
 import { Finder } from './screens/Finder';
 import { Stage } from './screens/Stage';
 import { Learn } from './screens/Learn';
+import { Listen } from './screens/Listen';
 import { stop } from './lib/player';
 import './App.css';
 
 const TABS = [
+  { id: 'listen', label: 'Listen', el: <Listen /> },
   { id: 'finder', label: 'Jam finder', el: <Finder /> },
   { id: 'stage', label: 'Stage', el: <Stage /> },
   { id: 'learn', label: 'Learn', el: <Learn /> },
@@ -31,6 +33,10 @@ export default function App() {
         </nav>
       </header>
       <main>{TABS.find((t) => t.id === tab)!.el}</main>
+      <footer className="app-footer">
+        Audio is analysed on your device and never uploaded.{' '}
+        <a href="https://github.com/thomasbrueggemann/gitar" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+      </footer>
     </div>
   );
 }

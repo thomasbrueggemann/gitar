@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:phone": "vite --host --mode phone",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run"
   },
   "dependencies": {
     "pitchy": "^4.1.0",
@@ -19,10 +21,17 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "oxlint": "^1.97.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.3",
     "vitest": "^5.1.2"
+  },
+  "description": "Listen to the band, find the chords, join in.",
+  "homepage": "https://thomasbrueggemann.github.io/gitar/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thomasbrueggemann/gitar.git"
   }
 }

@@ -1,0 +1,55 @@
+.finder { --kc: var(--muted); }
+.finder h2 { margin: 0 0 12px; font-size: 20px; display: flex; align-items: center; gap: 10px; }
+.finder h3 { margin: 16px 0 8px; font-size: 18px; }
+.fd-num { background: var(--accent); color: #111; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.fd-keys { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-bottom: 14px; }
+.fd-key { font-size: 22px; font-weight: 700; padding: 14px 4px; min-height: 56px; }
+.finder .btn.active { background: rgba(242, 181, 68, 0.14); border-width: 2px; }
+.fd-feels { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.fd-feel { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; padding: 12px; font-size: 14px; }
+.fd-feel strong { font-size: 17px; }
+.fd-lead { font-size: 17px; margin: 14px 0 0; }
+.fd-lib, .fd-sections { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.fd-libcard { border: 1px solid var(--border); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px; background: var(--bg); }
+.fd-libcard header { display: flex; flex-direction: column; gap: 2px; }
+.fd-libcard header strong { font-size: 17px; }
+.fd-libcard p { margin: 0; }
+.fd-names { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 26px; font-weight: 700; }
+.fd-names.small { font-size: 20px; }
+.fd-nums { font-size: 13px; }
+.fd-why { font-size: 14px; border-left: 3px solid var(--accent); padding-left: 10px; }
+.fd-why p + p { margin-top: 6px; }
+.fd-big { padding: 10px 16px; font-size: 16px; }
+.fd-note { color: var(--accent); margin: 8px 0; font-weight: 600; }
+.fd-transport { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 14px; }
+.fd-play { width: 64px; height: 56px; font-size: 26px; padding: 0; }
+.fd-bpm { display: flex; align-items: center; gap: 8px; }
+.fd-bpm input { width: 150px; }
+.fd-tog { padding: 10px 14px; font-size: 15px; }
+.fd-strip { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 12px; }
+.fd-empty { padding: 20px; border: 1px dashed var(--border); border-radius: 8px; text-align: center; }
+.fd-chip { position: relative; min-width: 96px; padding: 12px 18px 10px; border: 2px solid var(--border); border-radius: 10px; background: var(--bg); cursor: grab; display: flex; flex-direction: column; align-items: center; user-select: none; }
+.fd-chip:hover { border-color: var(--muted); }
+.fd-chip.sel { border-color: var(--accent); }
+.fd-chip.now { background: var(--accent); color: #111; border-color: var(--accent); }
+.fd-chip.now .muted { color: #333; }
+.fd-chip-name { font-size: 30px; font-weight: 800; line-height: 1.1; }
+.fd-chip-num { font-size: 14px; }
+.fd-x { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; font-size: 16px; line-height: 1; padding: 0; }
+.fd-x:hover { border-color: var(--bad); color: var(--bad); }
+.fd-from { color: var(--accent); }
+.fd-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.fd-group { border-top: 4px solid var(--kc); background: var(--bg); border-radius: 8px; padding: 10px; }
+.fd-group-h { display: flex; flex-direction: column; gap: 2px; margin-bottom: 8px; font-size: 13px; }
+.fd-group-h strong { color: var(--kc); font-size: 16px; }
+.fd-group-b { display: flex; flex-direction: column; gap: 8px; }
+.fd-sug { display: grid; grid-template-columns: 1fr 36px; gap: 6px; align-items: stretch; }
+.fd-sugbtn { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 12px 14px; border: 2px solid var(--kc); border-radius: 8px; background: var(--panel); color: var(--text); cursor: pointer; font: inherit; }
+.fd-sugbtn:hover { background: color-mix(in srgb, var(--kc) 18%, var(--panel)); }
+.fd-sugbtn .fd-chip-name { font-size: 26px; }
+.fd-why-btn { border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font: inherit; }
+.fd-reason { grid-column: 1 / -1; font-size: 13px; color: var(--muted); padding: 2px 4px 4px; }
+.fd-diagrams { display: flex; flex-wrap: wrap; gap: 20px; }
+.fd-saved { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fd-saved li { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px; border: 1px solid var(--border); border-radius: 8px; }
+@media (max-width: 600px) { .fd-keys { grid-template-columns: repeat(4, 1fr); } }

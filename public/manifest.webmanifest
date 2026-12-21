@@ -1,0 +1,13 @@
+{
+  "name": "gitar",
+  "short_name": "gitar",
+  "description": "Listen to the band, find the chords, join in.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#15161a",
+  "theme_color": "#15161a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "192x192 512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

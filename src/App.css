@@ -9,6 +9,9 @@
 .tab:hover { color: var(--text); }
 .tab.active { color: var(--text); border-color: var(--border); background: var(--panel); }
 
+.app-footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+.app-footer a { color: var(--text); }
+
 /* Shared building blocks for screens */
 .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 16px; }
 .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
@@ -22,3 +25,10 @@
 select { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 5px 8px; font: inherit; }
 .muted { color: var(--muted); }
 .big { font-size: 40px; font-weight: 700; }
+
+@media (max-width: 600px) {
+  .app { padding: 10px 12px 32px; padding-left: max(12px, env(safe-area-inset-left)); padding-right: max(12px, env(safe-area-inset-right)); }
+  .app-header { gap: 8px; margin-bottom: 12px; }
+  .app-header nav { flex-wrap: wrap; }
+  .tab { padding: 8px 10px; }
+}
