@@ -49,3 +49,7 @@ The code is in [`src/audio`](src/audio), and the music theory is in [`src/lib/ha
 ## Security
 
 See [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE)
